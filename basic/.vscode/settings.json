@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "types.h": "c",
+        "socket.h": "c",
+        "can.h": "c",
+        "if.h": "c",
+        "ioctl.h": "c"
+    },
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "/home/konsta/examples/c_cpp/can/basic",
+            "binaryPath": "/home/konsta/examples/c_cpp/can/basic/can-server",
+            "binaryArgs": []
+        }
+    ]
+}
